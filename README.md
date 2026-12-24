@@ -1,2 +1,2 @@
 # pico-ws2812-neopixels-leds
-to control leds with pico a rp2040
+py to control ws2812 neopixel leds with raspberry pi pico rp2040
